@@ -38,7 +38,7 @@
     "astro-icon": "^1.1.5",
     "hastscript": "^9.0.1",
     "katex": "^0.16.23",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.2.0",
     "mdast-util-to-string": "^4.0.0",
     "overlayscrollbars": "^2.12.0",
     "pagefind": "^1.4.0",
